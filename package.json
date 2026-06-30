@@ -1,0 +1,33 @@
+{
+  "name": "daraz-mern-stack",
+  "version": "1.0.0",
+  "description": "MERN Stack E-commerce Platform - Daraz.com Replica",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "dev:all": "concurrently \"npm run server\" \"npm run client\" \"npm run admin\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "admin": "cd admin/admin && npm run dev",
+    "build": "cd client && npm run build",
+    "build:admin": "cd admin/admin && npm run build",
+    "start": "cd server && npm start",
+    "seed": "cd server && npm run seed",
+    "install:server": "cd server && npm install",
+    "install:client": "cd client && npm install",
+    "install:admin": "cd admin/admin && npm install",
+    "install:all": "npm run install:server && npm run install:client && npm run install:admin"
+  },
+  "keywords": [
+    "mern",
+    "ecommerce",
+    "react",
+    "nodejs",
+    "express",
+    "mongodb"
+  ],
+  "author": "Ghufran Mahmood (04072213004)",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

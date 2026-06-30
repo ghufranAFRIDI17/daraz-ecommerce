@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Electronics",
+    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=900&h=600&fit=crop",
+    "icon": "📱",
+    "placeholder": "https://via.placeholder.com/300x200/6B7280/FFFFFF?text=Electronics"
+  },
+  {
+    "name": "Fashion",
+    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=900&h=600&fit=crop",
+    "icon": "👕",
+    "placeholder": "https://via.placeholder.com/300x200/6B7280/FFFFFF?text=Fashion"
+  },
+  {
+    "name": "Home & Garden",
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&h=600&fit=crop",
+    "icon": "🏠",
+    "placeholder": "https://via.placeholder.com/300x200/6B7280/FFFFFF?text=Home%20%26%20Garden"
+  },
+  {
+    "name": "Health & Beauty",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=900&h=600&fit=crop",
+    "icon": "💄",
+    "placeholder": "https://via.placeholder.com/300x200/6B7280/FFFFFF?text=Health%20%26%20Beauty"
+  },
+  {
+    "name": "Sports & Outdoor",
+    "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=900&h=600&fit=crop",
+    "icon": "⚽",
+    "placeholder": "https://via.placeholder.com/300x200/6B7280/FFFFFF?text=Sports%20%26%20Outdoor"
+  },
+  {
+    "name": "Books & Media",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=900&h=600&fit=crop",
+    "icon": "📚",
+    "placeholder": "https://via.placeholder.com/300x200/6B7280/FFFFFF?text=Books%20%26%20Media"
+  },
+  {
+    "name": "Automotive",
+    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=900&h=600&fit=crop",
+    "icon": "🚗",
+    "placeholder": "https://via.placeholder.com/300x200/6B7280/FFFFFF?text=Automotive"
+  },
+  {
+    "name": "Baby & Kids",
+    "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=900&h=600&fit=crop",
+    "icon": "🍼",
+    "placeholder": "https://via.placeholder.com/300x200/6B7280/FFFFFF?text=Baby%20%26%20Kids"
+  },
+  {
+    "name": "Groceries",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=900&h=600&fit=crop",
+    "icon": "🛒",
+    "placeholder": "https://via.placeholder.com/300x200/6B7280/FFFFFF?text=Groceries"
+  },
+  {
+    "name": "Travel & Luggage",
+    "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=900&h=600&fit=crop",
+    "icon": "🧳",
+    "placeholder": "https://via.placeholder.com/300x200/6B7280/FFFFFF?text=Travel%20%26%20Luggage"
+  }
+]

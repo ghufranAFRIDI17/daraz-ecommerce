@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --chart-1: theme('colors.daraz-orange');
+  --chart-2: theme('colors.daraz-blue');
+  --chart-3: theme('colors.daraz-success');
+  --chart-4: theme('colors.daraz-warning');
+  --chart-5: theme('colors.daraz-navy');
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-daraz-orange text-white font-semibold py-2 px-4 rounded-sm hover:bg-daraz-dark-orange transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-outline {
+    @apply border border-daraz-orange text-daraz-orange font-semibold py-2 px-4 rounded-sm hover:bg-daraz-50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .input-field {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-sm focus:outline-none focus:ring-2 focus:ring-daraz-orange/30 focus:border-daraz-orange;
+  }
+
+  .card {
+    @apply bg-white border border-gray-200 rounded-sm shadow-sm;
+  }
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f9fafb;
+  color: #111827;
+}
